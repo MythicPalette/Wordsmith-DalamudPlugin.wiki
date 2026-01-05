@@ -60,3 +60,25 @@ Here is where you can assign nicknames to your linkshells by replacing the numbe
 
 # Colors
 Adjust the colors for channel headers and spelling errors.
+
+# Advanced Settings
+Several advanced options are put behind the `Show Advanced Settings` option. Some of these settings can change Wordsmith's behavior drastically, so please be careful. While these settings will mostly not be individually discussed, there are two primary ones that should be.
+
+`Cleaning String` is found on the `Spell Check` tab. This is a comprehensive list of every symbol that is safe to send through FFXIV's chat. All other symbols will fail to send properly.
+
+`Custom Marks & Tags` In the `Marks & Tags` section of the `Scratch Pad` tab there is a custom section that allows you to create new markers. This is a very advanced tool but it can be used to do some unique things. It looks like this:
+<img width="786" height="257" alt="image" src="https://github.com/user-attachments/assets/66e146ba-34f5-4bbe-939a-ab9c578e7012" />
+
+You can create custom markers fairly easily here. The first option is the text, this should be self-explanatory.
+
+`Position` is where in the chunk it should be displayed. How this works is not necessarily clear at first glance. Think of this way, a chunk is built like this:
+
+`OOC` `Body` `OOC` `Continuation Marker`
+
+Moving the dot is where in this structure you want the mark to be placed. The default is "between OOC tags and Continuation Mark" but you can move it anywhere "in the sentence".
+
+`Show On`defines which chunks will have this mark. These are pretty simple except for the option `Every Nth`. Every Nth allows you to do very precise marking. For instance `Repeat every 2 chunks starting at 1` will put the mark in every other chunk, starting with the first one.
+
+`Display when there is/are \_\_\_ chunks` is used to determine the tolerable chunk count for this marker.
+
+`Display when OOC is \_\_\_:` allows you to control the relationship between this mark and OOC.
