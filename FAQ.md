@@ -1,0 +1,3 @@
+# Q: I want to add a custom dictionary. How can I?
+A: To add a custom Dictionary, you have to place the file inside of the `%appdata%/XIVLauncher/installedPlugins/Wordsmith/Dictionaries` folder. If you do not have this folder, you can safely create it and install your dictionary. Please refer to the official dictionary files in their repository here:
+[https://github.com/MythicPalette/WordsmithDictionaries/tree/main/library](https://github.com/MythicPalette/WordsmithDictionaries/tree/main/library)
