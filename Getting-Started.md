@@ -1,0 +1,29 @@
+# Getting Started
+## UI Overview
+<img width="523" height="441" alt="image" src="https://github.com/user-attachments/assets/9d216493-df19-4374-a3b7-9a1c91bd81f9" />
+
+
+1. Channel Parse Lock
+2. Channel Options
+3. OOC Toggle
+4. Text Preview Area
+5. Text Input Area
+6. Previous Chunk Button
+7. Copy Chunk Button
+8. Next Chunk Button
+9. Clear Text Button
+10. Delete Pad Button
+
+## Using The Text Editor
+To start using Wordsmith, type the `/scratchpad` command. This will open a new Scratch Pad. You can have as many Scratch Pads open as you want. 
+
+Type your text in the `Text Input Area`. When you are finished writing your text, press the `Copy Chunk Button`. This will copy the fully formatted text to your clipboard. You can then paste this text into the game's textbox and hit enter. If you use the enter key to add a new line to the `Text Input Area`, this will manually define the end of a chunk. This is great for manually breaking apart your text for the flow of RP but can be used however you like.
+
+If you type a channel into the `Text Input Area` and `Channel Parse Lock` is `Unlocked`, you change the channel by typing it into the `Text Input Area` followed by a space at the very start of the text. (i.e. Typing `/fc` followed a space will change the current channel to `Free Company`. If the `Channel Parse Lock` is locked, this behavior is disabled.
+
+If your text is too long for a single message, the text will automatically be broken up into `Chunks` that will fit in the text. If your message is broken into chunks, click the `Copy Chunk Button`, paste and send the text, then click the `Copy Chunk Button` again. The `Copy Chunk Button` automatically goes to the next chunk, there is no need to use the `Next Chunk Button` every time.
+
+Once you've sent all chunks, you can press the `Clear Text Button`. This will remove all of the text and give you a clean Scratch Pad. There is an option in Settings that, when enabled, automatically clears the text for you upon copying the last `Chunk`.
+
+## Chunk Controls
+The `Previous Chunk Button` and `Next Chunk Button` are useful for copying chunks out of order or — as is more often the case — to re-copy a chunk if you accidentally double-click the button.
