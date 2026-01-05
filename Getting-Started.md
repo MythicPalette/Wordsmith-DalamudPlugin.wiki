@@ -13,8 +13,20 @@
 9. Clear Text Button
 10. Delete Pad Button
 
+# Commands
+`/scratchpad` This opens a new Scratch Pad
+
+`/scratchpad <id>` This re-opens a Scratch Pad with the given Id or creates it. This includes text Ids so you can even do things like `/scratchpad Phantom RP` to create a Scratch Pad with the id "Phantom RP" as seen below. This is great for managing multiple Scratch Pads.
+
+<img width="408" height="205" alt="image" src="https://github.com/user-attachments/assets/fef5250f-94cc-48f5-9f40-d6ce49f9520c" />
+
+`/wordsmith` Opens the settings window.
+
+`/thesaurus` Opens the thesaurus window.
+
+
 # Using The Text Editor
-To start using Wordsmith, type the `/scratchpad` command. This will open a new Scratch Pad. You can have as many Scratch Pads open as you want. 
+To start using Wordsmith, use the `/scratchpad` command. This will open a new Scratch Pad. You can have as many Scratch Pads open as you want. 
 
 Type your text in the `Text Input Area`. When you are finished writing your text, press the `Copy Chunk Button`. This will copy the fully formatted text to your clipboard. You can then paste this text into the game's textbox and hit enter. If you use the enter key to add a new line to the `Text Input Area`, this will manually define the end of a chunk. This is great for manually breaking apart your text for the flow of RP but can be used however you like.
 
