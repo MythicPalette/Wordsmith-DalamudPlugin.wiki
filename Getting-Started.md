@@ -26,3 +26,7 @@ Once you've sent all chunks, you can press the `Clear Text Button`. This will re
 
 # Chunk Controls
 The `Previous Chunk Button` and `Next Chunk Button` are useful for copying chunks out of order or — as is more often the case — to re-copy a chunk if you accidentally double-click the button.
+
+# Aliases
+Aliases are a more advanced feature designed to save time. They allow you to create custom slash commands for changing channels. The most practical use of this is if you have someone you frequently `/tell` with, you can create an alias which allows you to automatically switch the Scratch Pad to `/tell` with that user's info already entered as demonstrated below.
+![ffxiv_dx11_1iCRHepbFi](https://github.com/user-attachments/assets/f17f2a00-c61b-403f-b437-c04d1bf55a85)
