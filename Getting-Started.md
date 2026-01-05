@@ -42,3 +42,20 @@ The `Previous Chunk Button` and `Next Chunk Button` are useful for copying chunk
 # Aliases
 Aliases are a more advanced feature designed to save time. They allow you to create custom slash commands for changing channels. The most practical use of this is if you have someone you frequently `/tell` with, you can create an alias which allows you to automatically switch the Scratch Pad to `/tell` with that user's info already entered as demonstrated below.
 ![ffxiv_dx11_1iCRHepbFi](https://github.com/user-attachments/assets/f17f2a00-c61b-403f-b437-c04d1bf55a85)
+
+# Scratch Pad History
+By selecting `History` in the `Text` menu on a Scratch Pad, you can see the chunk history.
+<img width="387" height="393" alt="image" src="https://github.com/user-attachments/assets/1f2766b1-61f7-449f-acf7-c4ad9ff61045" />
+
+
+This history allows you to view the log of the chat but it also allows you to interact with this data. Using the context menu — accessed via right-click — you will be presented with the following options:
+
+`Reload Pad State` This reloads the pad with that data, restoring your text and chunk data.
+
+`Copy All To Clipboard` Copy the entire text to clipboard.
+
+`Copy Text To Clipboard` There is one key difference between this and the previous option; this one copies only the right-clicked chunk.
+
+`Delete` deletes this item from history
+
+`Delete All` empties your history.
