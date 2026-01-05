@@ -39,3 +39,24 @@ This is where you can create alias commands for chats. This can be used for time
 <img width="548" height="143" alt="image" src="https://github.com/user-attachments/assets/89cc0264-3466-4213-af91-15224e2ef77f" />
 
 To create an alias, fill in the information and hit the `+` button before hitting `Apply`. If your alias does not have an `X` button on the end, it is _NOT_ created yet.
+
+# Spell Check
+`Auto-Spell Check` When enabled, Scratch Pads will automatically check for spelling errors after a brief pause in your typing.
+
+`Ignore Hyphen-Terminated Words` Ignore words that end in a hyphen. This is most useful for roleplay wherein you are emulating a word being cut off.
+
+`Fix Spacing` When enabled automatically remove double spaces from your text.
+
+`Maximum Suggestions` The maximum number of word suggestions for the spell checker to offer. Note that very high values can slow down the spell checker.
+
+`Reload Dictionary` Re-download the dictionary from Github
+
+`Dictionary Selection` This allows you to switch which Dictionary you are using. You can use provided dictionaries (preceded with "web:") or local dictionaries if you install them (preceded with "local:"). To install custom dictionaries, please refer to the FAQ page.
+
+`Custom Dictionary Entries` A comprehensive list of every word that you have used the "Add To Dictionary" feature with. You can use this delete individual words or you can hit Delete All if you choose.
+
+# Linkshells
+Here is where you can assign nicknames to your linkshells by replacing the number with whatever name you prefer.
+
+# Colors
+Adjust the colors for channel headers and spelling errors.
