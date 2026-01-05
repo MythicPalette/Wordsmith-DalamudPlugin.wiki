@@ -1,5 +1,4 @@
-# Getting Started
-## UI Overview
+# UI Overview
 <img width="523" height="441" alt="image" src="https://github.com/user-attachments/assets/9d216493-df19-4374-a3b7-9a1c91bd81f9" />
 
 
@@ -14,7 +13,7 @@
 9. Clear Text Button
 10. Delete Pad Button
 
-## Using The Text Editor
+# Using The Text Editor
 To start using Wordsmith, type the `/scratchpad` command. This will open a new Scratch Pad. You can have as many Scratch Pads open as you want. 
 
 Type your text in the `Text Input Area`. When you are finished writing your text, press the `Copy Chunk Button`. This will copy the fully formatted text to your clipboard. You can then paste this text into the game's textbox and hit enter. If you use the enter key to add a new line to the `Text Input Area`, this will manually define the end of a chunk. This is great for manually breaking apart your text for the flow of RP but can be used however you like.
@@ -25,5 +24,5 @@ If your text is too long for a single message, the text will automatically be br
 
 Once you've sent all chunks, you can press the `Clear Text Button`. This will remove all of the text and give you a clean Scratch Pad. There is an option in Settings that, when enabled, automatically clears the text for you upon copying the last `Chunk`.
 
-## Chunk Controls
+# Chunk Controls
 The `Previous Chunk Button` and `Next Chunk Button` are useful for copying chunks out of order or — as is more often the case — to re-copy a chunk if you accidentally double-click the button.
