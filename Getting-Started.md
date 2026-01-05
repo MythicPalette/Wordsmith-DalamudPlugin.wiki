@@ -59,3 +59,8 @@ This history allows you to view the log of the chat but it also allows you to in
 `Delete` deletes this item from history
 
 `Delete All` empties your history.
+
+# Word Usage
+By selecting `Word Usage` from the `Text` menu, you can access your word usage stats. If you worry that you use a word too frequently or just want to know what a breakdown of your word usage looks like, you can here.
+
+You can also sort the list by clicking on either the `Word` or `Uses` header.
